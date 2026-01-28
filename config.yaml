@@ -1,0 +1,25 @@
+run_id: "250515_mNGS_ONT_KWB"
+data_root: "data"
+
+ref_mmi: "ref_db/microbes.mmi"
+ref_fasta: "ref_db/microbes.fasta"
+
+threads_map: 16
+threads_human: 16
+
+do_human_filter: false
+human_mmi: "ref_db/human.mmi"
+
+write_depth: true
+
+score:
+  mapq_cap: 60
+  baseq_cap: 40
+  w_mapq: 0.35
+  w_baseq: 0.25
+  w_identity: 0.30
+  w_alnfrac: 0.10
+
+per_read:
+  include_secondary: false
+  include_supplementary: false
